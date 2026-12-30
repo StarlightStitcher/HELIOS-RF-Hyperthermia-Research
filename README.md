@@ -79,6 +79,10 @@ HELIOS-RF-Hyperthermia-Research/
     └── README.md
 ```
 
+## Archive status
+
+The HELIOS documentation archive is complete for the source materials currently available. It includes separate computational and experimental study notes, an evidence and limitations summary, and guidance for future source-data additions. Original simulation projects, raw experimental data, and binary figures were not supplied in a form that could be added to this repository; their absence is recorded rather than filled with generated substitutes.
+
 ## Project provenance
 
 This documentation is based on the course materials and working files associated with:
@@ -87,7 +91,7 @@ This documentation is based on the course materials and working files associated
 - MATLAB antenna-calculation and Ansys field-plotting scripts
 - HFSS field plots and model visualizations reproduced in the supplied reports
 
-Original project files and raw exports should be added where available. Figures and derived plots should be labeled according to whether they are simulated, measured, or post-processed.
+The supplied reports and documentation form the current portfolio archive. The original HFSS project files, raw SAR/field exports, raw temperature CSVs, and complete MATLAB source set were not included in the available materials. They have not been reconstructed. Figures and derived plots should be labeled according to whether they are simulated, measured, or post-processed.
 
 ---
 
