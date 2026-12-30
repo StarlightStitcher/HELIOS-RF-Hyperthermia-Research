@@ -1,5 +1,7 @@
 # HELIOS — RF Hyperthermia Research
 
+![HELIOS project banner](assets/helios-banner.png)
+
 **Computational and experimental investigation of RF interactions with biological tissue.**
 
 HELIOS documents an academic research project exploring radio-frequency (RF) hyperthermia through electromagnetic simulation and a separate laboratory temperature experiment. The work combines antenna-array modeling, a simplified biological-tissue phantom, specific absorption rate (SAR) visualization, and experimental measurements in skin-mimicking gel.
@@ -74,14 +76,15 @@ HELIOS-RF-Hyperthermia-Research/
 │   ├── experimental-study.md
 │   └── results-and-limitations.md
 ├── assets/
-│   └── README.md
+│   ├── README.md
+│   └── helios-banner.png
 └── data/
     └── README.md
 ```
 
 ## Archive status
 
-The HELIOS documentation archive is complete for the source materials currently available. It includes separate computational and experimental study notes, an evidence and limitations summary, and guidance for future source-data additions. Original simulation projects, raw experimental data, and binary figures were not supplied in a form that could be added to this repository; their absence is recorded rather than filled with generated substitutes.
+The HELIOS documentation archive is complete for the source materials currently available. It includes separate computational and experimental study notes, an evidence and limitations summary, and guidance for future source-data additions. Original simulation projects and raw experimental data were not supplied in a form that could be added to this repository; their absence is recorded rather than filled with generated substitutes. The project banner is included in `assets/helios-banner.png`.
 
 ## Project provenance
 
