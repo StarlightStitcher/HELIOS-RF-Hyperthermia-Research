@@ -1,5 +1,9 @@
 # Assets
 
+## Project banner
+
+`helios-banner.png` is the HELIOS repository banner, displayed at the top of the main README.
+
 Add project figures and photographs here.
 
 Recommended organization:
